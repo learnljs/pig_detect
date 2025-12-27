@@ -1,0 +1,26 @@
+model:
+  num_classes: 3
+  pretrained: true
+
+data:
+  # Update root_dir to your COCO-format dataset location
+  root_dir: "H:/暂存文件（下载文件）/实验/PIG.v1i.coco-segmentation"
+  train_dir: "train"
+  valid_dir: "valid"
+  test_dir: "test"
+  classes:
+    - "background"
+    - "pig"
+    - "person"
+
+training:
+  batch_size: 2
+  num_epochs: 10
+  learning_rate: 0.005
+  momentum: 0.9
+  weight_decay: 0.0005
+  step_size: 3
+  gamma: 0.1
+
+inference:
+  confidence_threshold: 0.5
